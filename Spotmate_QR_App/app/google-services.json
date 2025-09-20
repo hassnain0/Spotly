@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "46962726321",
+    "firebase_url": "https://spotmate-395108-default-rtdb.firebaseio.com",
+    "project_id": "spotmate-395108",
+    "storage_bucket": "spotmate-395108.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46962726321:android:84efef7cc6d9966d74d990",
+        "android_client_info": {
+          "package_name": "com.example.qr_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "46962726321-2bun6f77f07nfeo4e38l8hrta65g8vmi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqOUsXWi4uyZjoSq8rhLxyb4V_bo2pVJg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "46962726321-2bun6f77f07nfeo4e38l8hrta65g8vmi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46962726321:android:7e3edfb33e84dece74d990",
+        "android_client_info": {
+          "package_name": "com.example.spotmate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "46962726321-nkg2f2qs20s0ddhr7td1jhf2af58bff8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.spotmate",
+            "certificate_hash": "9a48dfafb246ee438b695ad0b60aded62cfc9981"
+          }
+        },
+        {
+          "client_id": "46962726321-2bun6f77f07nfeo4e38l8hrta65g8vmi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqOUsXWi4uyZjoSq8rhLxyb4V_bo2pVJg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "46962726321-2bun6f77f07nfeo4e38l8hrta65g8vmi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46962726321:android:2de59b0baee8642274d990",
+        "android_client_info": {
+          "package_name": "com.example.spotmateAdmin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "46962726321-2bun6f77f07nfeo4e38l8hrta65g8vmi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqOUsXWi4uyZjoSq8rhLxyb4V_bo2pVJg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "46962726321-2bun6f77f07nfeo4e38l8hrta65g8vmi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

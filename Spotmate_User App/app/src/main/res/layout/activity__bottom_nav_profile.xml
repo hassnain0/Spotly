@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    tools:context=".Activities._5_Profile.Act__Profile_Fragment"
+    >
+
+    <!-- Title: Profile -->
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/my_bookmarks_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:elevation="4dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:titleTextColor="@android:color/black" >
+
+        <TextView
+            android:id="@+id/toolbar_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="My Profile"
+            android:textColor="#4A6FFE"
+            android:textStyle="bold"
+            android:gravity="left"
+            android:textSize="20dp"
+            android:layout_gravity="start|center_vertical" />
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_gravity="center"
+        android:layout_weight="1"
+        android:padding="20dp">
+
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <!-- Profile Image and Edit Icon -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_gravity="center"
+        >
+        <ImageView
+            android:id="@+id/profileImage"
+            android:layout_width="108dp"
+            android:layout_height="108dp"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center"
+
+            android:background="@drawable/rounded_image"
+            android:scaleType="centerCrop" />
+
+    </RelativeLayout>
+
+
+    <!-- Email -->
+    <TextView
+        android:id="@+id/name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="22dp"
+        android:textStyle="bold"
+
+        android:textColor="@android:color/black"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="4dp"
+        />
+    <!-- Email -->
+    <TextView
+        android:id="@+id/emailTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="18sp"
+        android:textColor="#B0ACB8"
+        android:gravity="center_horizontal"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Break line -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#BDBDBD"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Button Options (using TextViews) -->
+    <TextView
+        android:id="@+id/editProfileTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Edit Profile"
+        android:drawableStart="@drawable/icons8_user_25"
+        android:drawablePadding="15dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="10dp"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground" />
+
+
+    <TextView
+        android:id="@+id/addVehicles"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Vehicles"
+        android:drawableStart="@drawable/icons8_add_car_25"
+        android:drawablePadding="15dp"
+        android:layout_marginBottom="10dp"
+
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:layout_marginTop="8dp"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground" />
+
+    <TextView
+        android:id="@+id/add_payment_methods"
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Payment Methods"
+        android:drawableStart="@drawable/icons8_payment_method_25"
+        android:drawablePadding="15dp"
+        android:layout_marginBottom="10dp"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:layout_marginTop="8dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground" />
+    <TextView
+        android:id="@+id/help_center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Help Center"
+        android:drawableStart="@drawable/icons8_help_center1_25"
+        android:drawablePadding="15dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="15dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground" />
+
+    <TextView
+        android:id="@+id/logout_textview"
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Logout"
+        android:drawableStart="@drawable/icons8_logout_25"
+        android:drawableTint="@android:color/holo_red_dark"
+        android:drawablePadding="15dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="15dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:textSize="18sp"
+        android:textColor="@android:color/holo_red_dark"
+        android:background="?attr/selectableItemBackground" />
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</LinearLayout>

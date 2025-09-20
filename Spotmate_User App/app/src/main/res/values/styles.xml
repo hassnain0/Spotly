@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/lightWhite</item>
+
+<!--    <style name="SplashTheme" parent="Theme.AppCompat.Light.NoActionBar">-->
+<!--        <item name="android:windowBackground">@drawable/splash_background</item>-->
+<!--        &lt;!&ndash; Customize other attributes as needed &ndash;&gt;-->
+    </style>
+    <style name="CustomCalendarView" parent="@android:style/Widget.CalendarView">
+        <item name="android:selectedDateVerticalBar">@drawable/selected_date_vertical_bar</item>
+        <item name="android:selectedWeekBackgroundColor">#4A6FFE</item>
+    </style>
+    <style name="RoundedCorners" parent="">
+        <item name="cornerSize">28dp</item>
+    </style>
+
+
+
+
+</resources>
+

@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.example.spotmateAdmin.Act_6_Auth_Choose1"
+    android:padding="16dp">
+
+    <!-- Toolbar with Back button and Title -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/white"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="?attr/actionBarTheme"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:elevation="10dp"
+        app:layout_constraintVertical_bias="0.0">
+
+        <ImageView
+            android:id="@+id/iv_backIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icons8_back_48"
+            app:tint="#4A6FFE" />
+
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <!-- Let's you in Text -->
+    <TextView
+        android:id="@+id/titleText"
+        android:fontFamily="@font/poppins"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:text="Let's Get You In"
+        android:textStyle="bold"
+        android:textSize="28sp"
+        android:textColor="#000000"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Continue with Facebook Button -->
+        <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/facebookButton"
+        android:layout_width="0dp"
+
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="30dp"
+        android:paddingStart="40dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:paddingEnd="40dp"
+        android:backgroundTint="@android:color/white"
+        android:background="@drawable/rounded_button_white"
+        android:drawableStart="@drawable/icons8_facebook_48"
+        android:text="Continue with Facebook"
+        android:textColor="#000000"
+        android:textSize="30px"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/titleText" />
+
+
+
+    <!-- Continue with Google Button -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/googleButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="30dp"
+        android:paddingStart="40dp"
+        android:textSize="30px"
+
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:paddingEnd="40dp"
+        android:backgroundTint="@android:color/white"
+
+        android:background="@drawable/rounded_button_white"
+        android:drawableStart="@drawable/icons8_google_48"
+        android:text="Continue with Google"
+        android:textColor="#000000"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/facebookButton" />
+
+        <!-- Continue with Apple Button -->
+        <androidx.appcompat.widget.AppCompatButton
+
+        android:id="@+id/appleButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="30dp"
+            android:textSize="30px"
+
+            android:paddingStart="40dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:paddingEnd="40dp"
+            android:backgroundTint="@android:color/white"
+
+            android:background="@drawable/rounded_button_white"
+        android:drawableStart="@drawable/icons8_apple_logo_50"
+        android:text="Continue with Apple"
+        android:textColor="#000000"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/googleButton" />
+
+    <!-- Horizontal Line with 'or' Text -->
+    <View
+        android:id="@+id/lineView"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="60dp"
+        android:layout_marginLeft="70dp"
+        android:background="#B0ACB8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/orText"
+        app:layout_constraintTop_toBottomOf="@+id/appleButton" />
+
+    <TextView
+        android:id="@+id/orText"
+        android:fontFamily="@font/poppins"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+
+        android:text="or"
+        android:textColor="#B0ACB8"
+        app:layout_constraintStart_toEndOf="@+id/lineView"
+        app:layout_constraintEnd_toStartOf="@+id/lineView2"
+        app:layout_constraintTop_toTopOf="@+id/lineView"
+        app:layout_constraintBottom_toBottomOf="@+id/lineView" />
+
+    <View
+        android:id="@+id/lineView2"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginRight="70dp"
+        android:background="#B0ACB8"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/orText"
+        app:layout_constraintTop_toTopOf="@+id/orText"
+        app:layout_constraintBottom_toBottomOf="@+id/orText" />
+
+    <!-- Sign in with Password Button -->
+        <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/signInButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="42dp"
+
+        android:layout_marginLeft="50dp"
+        android:layout_marginRight="50dp"
+        android:fontFamily="@font/poppins_regular"
+        android:background="@drawable/rounded_button_blue"
+        android:text="Sign in with password"
+        android:textColor="#F7FFFF"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lineView" />
+
+    <!-- Don't have an account? Sign up Text -->
+    <TextView
+        android:id="@+id/signupInfoText"
+        android:fontFamily="@font/poppins"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginLeft="70dp"
+        android:text="Don't have an account? "
+        android:textColor="#B0ACB8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/signInButton" />
+
+    <TextView
+        android:id="@+id/signupButton"
+        android:fontFamily="@font/poppins"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sign up"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="1dp"
+        android:textColor="#4F5FFE"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@+id/signupInfoText"
+        app:layout_constraintTop_toBottomOf="@+id/signInButton" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

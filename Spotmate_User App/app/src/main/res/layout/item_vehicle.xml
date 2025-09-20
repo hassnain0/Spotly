@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/rounded_button_white"
+    android:padding="16dp"
+    android:layout_margin="15dp">
+
+    <RadioButton
+        android:id="@+id/radio_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:buttonTint="#0000FF"
+        android:clickable="false" />
+
+
+    <ImageView
+        android:id="@+id/car_icon"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_alignParentStart="true"
+        android:src="@drawable/carside" />
+
+    <TextView
+        android:id="@+id/car_name"
+        android:fontFamily="@font/poppins"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/car_icon"
+        android:layout_marginStart="16dp"
+        android:text="Car Name"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/car_number"
+        android:fontFamily="@font/poppins_italic"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/car_name"
+        android:layout_toEndOf="@id/car_icon"
+        android:layout_marginStart="16dp"
+        android:text="Car Number"
+        android:textSize="12sp" />
+</RelativeLayout>

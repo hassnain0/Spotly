@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Activities._1OnBoarding.Act_7_Auth_Signup2"
+    android:padding="16dp">
+
+    <!-- Toolbar with Back button and Title -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/white"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="?attr/actionBarTheme"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:elevation="10dp"
+        app:layout_constraintVertical_bias="0.0">
+
+        <ImageView
+            android:id="@+id/iv_backIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/icons8_back_48"
+            app:tint="#4A6FFE" />
+
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <!-- Create Your Account Text -->
+    <TextView
+        android:id="@+id/createAccountLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="35dp"
+        android:layout_marginRight="2dp"
+        android:text="Create your Account"
+        android:textColor="@color/black"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar" />
+
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Email"
+        android:drawablePadding="8dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:background="@drawable/envelope_background"
+        android:drawableLeft="@drawable/icons8_email_24"
+        android:inputType="textEmailAddress"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/createAccountLabel"  />
+
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:drawablePadding="8dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:background="@drawable/envelope_background"
+        android:drawableLeft="@drawable/icons8_password_24"
+        android:inputType="textPassword"
+        android:drawableRight="@drawable/vector"
+
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/email"  />
+
+    <EditText
+        android:id="@+id/repeatPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Confirm Password"
+        android:drawablePadding="8dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:background="@drawable/envelope_background"
+        android:drawableLeft="@drawable/icons8_password_24"
+        android:inputType="textPassword"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/password"  />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/signupButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="54dp"
+        android:background="@drawable/rounded_button_blue"
+        android:text="Sign Up"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        app:layout_constraintEnd_toEndOf="@+id/repeatPassword"
+        app:layout_constraintStart_toStartOf="@+id/repeatPassword"
+        app:layout_constraintTop_toBottomOf="@+id/repeatPassword" />
+
+    <!-- Horizontal Line with 'or' Text -->
+    <View
+        android:id="@+id/lineView"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginLeft="70dp"
+        android:background="#B0ACB8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/orText"
+        app:layout_constraintTop_toBottomOf="@+id/signupButton" />
+
+    <TextView
+        android:id="@+id/orText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:text="or continue with"
+        android:textColor="#000000"
+        app:layout_constraintStart_toEndOf="@+id/lineView"
+        app:layout_constraintEnd_toStartOf="@+id/lineView2"
+        app:layout_constraintTop_toTopOf="@+id/lineView"
+        app:layout_constraintBottom_toBottomOf="@+id/lineView" />
+    <View
+        android:id="@+id/lineView2"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginRight="70dp"
+        android:background="#B0ACB8"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/orText"
+        app:layout_constraintTop_toTopOf="@+id/orText"
+        app:layout_constraintBottom_toBottomOf="@+id/orText" />
+
+    <!-- Facebook Button -->
+    <ImageView
+        android:id="@+id/facebookButton"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="1dp"
+        android:src="@drawable/icons8_facebook_48"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lineView2"
+        app:layout_constraintVertical_bias="0.251"
+        app:layout_constraintWidth_percent="0.33" />
+
+    <!-- Gmail Button -->
+    <ImageView
+        android:id="@+id/gmailButton"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icons8_google_48"
+        android:layout_marginTop="1dp"
+        app:layout_constraintStart_toEndOf="@+id/facebookButton"
+        app:layout_constraintTop_toTopOf="@+id/facebookButton"
+        app:layout_constraintBottom_toBottomOf="@+id/facebookButton"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintWidth_percent="0.33" />
+
+    <!-- Apple Button -->
+    <ImageView
+        android:id="@+id/appleButton"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icons8_apple_logo_50"
+        app:layout_constraintStart_toEndOf="@+id/gmailButton"
+        app:layout_constraintTop_toTopOf="@+id/gmailButton"
+        app:layout_constraintBottom_toBottomOf="@+id/gmailButton"
+        app:layout_constraintHorizontal_bias="1"
+        app:layout_constraintWidth_percent="0.33" />
+
+    <!-- Already have an Account? Sign in Text -->
+    <TextView
+        android:id="@+id/signupInfoText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Already have an Account?"
+        android:textColor="#B0ACB8"
+        app:layout_constraintStart_toStartOf="@id/facebookButton"
+        app:layout_constraintTop_toBottomOf="@+id/facebookButton" />
+
+    <TextView
+        android:id="@+id/signinTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="20dp"
+        android:text="Sign in!"
+        android:textColor="#4F5FFE"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/signupInfoText"
+        app:layout_constraintTop_toBottomOf="@+id/appleButton"
+        app:layout_constraintWidth_percent="0.33" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

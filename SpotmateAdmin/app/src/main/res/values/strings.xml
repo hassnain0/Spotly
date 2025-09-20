@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Admin Spotmate</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_booking">Booking</string>
+    <string name="nav_status">Status</string>
+    <string name="nav_profile">Profile</string>
+    <string name="details_string">Details</string>
+    <string name="cancel_string">Cancel</string>
+    <string name="cloud_styling_basic_map_id">e95cd81ef67cca4b</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- Strings used for fragments for navigation -->
+
+</resources>

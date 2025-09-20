@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/bottom_home"
+        android:enabled="true"
+        android:title="@string/nav_home" />
+
+    <item
+        android:id="@+id/navigation_report"
+        android:enabled="true"
+        android:icon="@drawable/report"
+        android:title="Reports" />
+    <item
+        android:id="@+id/navigation_status"
+        android:enabled="true"
+        android:icon="@drawable/status"
+        android:title="@string/nav_status" />
+
+<!--    <item-->
+<!--        android:id="@+id/navigation_booking"-->
+<!--        android:enabled="true"-->
+<!--        android:icon="@drawable/bottom_booking"-->
+<!--        android:title="@string/nav_booking" />-->
+
+    <item
+        android:id="@+id/navigation_profile"
+        android:enabled="true"
+        android:icon="@drawable/bottom_profile"
+        android:title="@string/nav_profile" />
+
+</menu>

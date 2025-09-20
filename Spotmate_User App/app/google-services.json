@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "830562256690",
+    "firebase_url": "https://spotmate-d3528-default-rtdb.firebaseio.com",
+    "project_id": "spotmate-d3528",
+    "storage_bucket": "spotmate-d3528.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830562256690:android:42ba7bf57ddc6edefe792b",
+        "android_client_info": {
+          "package_name": "com.example.spotmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGIM60Jhyx3NYG0Mb8sfsFhQ-ARDhjPsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830562256690:android:dff82452049e7741fe792b",
+        "android_client_info": {
+          "package_name": "com.example.spotmateAdmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGIM60Jhyx3NYG0Mb8sfsFhQ-ARDhjPsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

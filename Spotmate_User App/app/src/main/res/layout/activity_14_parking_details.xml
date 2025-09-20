@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lightWhite"
+    tools:context=".Activities._2_Home.Act_14_Parking_Details">
+
+    <!-- Toolbar with Back button and Title -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/white"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="?attr/actionBarTheme"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:elevation="10dp"
+        app:layout_constraintVertical_bias="0.0">
+
+        <ImageView
+            android:id="@+id/iv_backIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icons8_back_48"
+            app:tint="#4A6FFE" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Parking Details"
+            android:fontFamily="@font/poppins_bold"
+            android:layout_gravity="center"
+            android:textColor="@android:color/black"
+            android:textSize="16dp"/>
+
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <ScrollView
+
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:padding="15dp"
+        android:scrollbars="none"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/parking_lot_cover_image"
+        android:layout_width="match_parent"
+        android:layout_height="206dp"
+        app:layout_constraintBottom_toTopOf="@+id/parkingNameLayout"
+        android:contentDescription="parking_lot_image"
+        android:scaleType="centerCrop"
+        android:src="@drawable/_327781"
+        app:shapeAppearanceOverlay="@style/RoundedCorners"
+        app:strokeWidth="2dp"
+        />
+
+    <LinearLayout
+        android:id="@+id/parkingNameLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/parking_lot_cover_image" >
+        <TextView
+            android:id="@+id/parking_lot_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/poppins_bold"
+
+            android:text="Parking Lot Of Shopping Mall"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="10dp"
+            />
+
+        <ImageView
+            android:id="@+id/bookmarkIcon"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="5dp"
+            android:src="@drawable/bookmark_empty_blue" />
+    </LinearLayout>
+
+
+
+    <TextView
+        android:id="@+id/parking_lot_address"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Trantow Courts San Manolia adsjaskjdkjasdkjashddkajshdajkshd "
+        android:textSize="14sp"
+        android:textColor="#9E9E9E"
+        app:layout_constraintTop_toBottomOf="@+id/parkingNameLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:fontFamily="@font/poppins_italic"
+        />
+    <TextView
+        android:id="@+id/descriptionLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Description"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="8dp"
+        tools:layout_editor_absoluteX="20dp"
+        app:layout_constraintTop_toBottomOf="@+id/parking_lot_address" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nestedscroll"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        app:layout_constraintTop_toBottomOf="@+id/descriptionLabel"
+        tools:layout_editor_absoluteX="16dp">
+
+        <TextView
+            android:id="@+id/descriptionText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:textSize="13sp"
+            android:text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.Lorem ipsum dolor sit amet, consectetur adipiscing elit.Lorem ipsum dolor sit amet, consectetur adipiscing elit.Lorem ipsum dolor sit amet, consectetur adipiscing elit.Lorem ipsum dolor sit amet, consectetur adipiscing elit.Lorem ipsum dolor sit amet, consectetur adipiscing elit.Sed et enim sit amet ligula facilisis vulputate a sit amet nulla. Morbi viverra, risus nec ultrices sollicitudin, ex nisi facilisis nibh, id pharetra nunc tortor eget neque." />
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:id="@+id/priceContainer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="vertical"
+        android:paddingStart="40dp"
+        android:paddingEnd="40dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        app:layout_constraintTop_toBottomOf="@+id/nestedscroll"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:background="@drawable/rounded_button_white"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/priceText"
+            android:fontFamily="@font/poppins_bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="4dp"
+            android:text="PKR 200"
+            android:textStyle="bold"
+            android:textColor="#4F5FFE"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/poppins_italic"
+            android:text="per hour"
+            android:layout_marginBottom="8dp"
+            android:textColor="#9E9E9E"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/breakLine"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#B0ACB8"
+        app:layout_constraintTop_toBottomOf="@+id/priceContainer"
+        android:layout_marginTop="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        app:layout_constraintTop_toBottomOf="@+id/breakLine"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:gravity="center">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/cancel_button"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="25dp"
+            android:background="@drawable/rounded_button_white"
+            android:text="Cancel"
+            android:textColor="#4A6FFE"
+
+            android:textAllCaps="false"
+            android:textSize="13sp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/book_button"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="25dp"
+            android:background="@drawable/rounded_button_blue"
+            android:text="Book Parking"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"/>
+
+    </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

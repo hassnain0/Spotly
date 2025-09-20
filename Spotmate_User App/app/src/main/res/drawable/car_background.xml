@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The car image -->
+    <item>
+        <bitmap
+            android:src="@drawable/cartopleft"
+            android:gravity="center"
+            android:tileMode="disabled" />
+    </item>
+
+    <!-- The button background (if you want to overlay the car image on top of the parking_btn) -->
+    <item>
+        <shape>
+            <corners android:radius="10dp"/>
+            <solid android:color="#434D5DFA"/>
+            <stroke android:color="@color/blue" android:width="3dp"/>
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/rounded_item_background"
+    android:backgroundTint="@color/lightWhite"
+    android:elevation="14dp"
+    android:paddingStart="12dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="10dp"
+    android:paddingEnd="15dp"
+    android:layout_margin="10dp"
+
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Car Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="85dp"
+            android:layout_height="85dp"
+            android:layout_gravity="center_vertical"
+            app:cardCornerRadius="20dp"
+            android:layout_marginStart="5dp"
+            app:cardElevation="2dp">
+
+            <ImageView
+                android:id="@+id/parkinglotImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/_327781" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Nested LinearLayout for Name, Address, Rate, and Duration -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginTop="5dp"
+            android:layout_marginStart="12dp"
+            android:orientation="vertical">
+
+            <!-- Parking Lot Name -->
+            <TextView
+                android:id="@+id/location_name"
+                android:fontFamily="@font/poppins_bold"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Parking Lot Name"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <!-- Parking Lot Address -->
+            <TextView
+                android:id="@+id/parkingLotAddress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Parking Lot Address"
+                android:textSize="11sp"
+                android:fontFamily="@font/poppins_italic"
+                android:layout_marginTop="5dp"
+                android:ellipsize="end"
+                android:maxLines="1" />
+
+
+            <!-- Rate and Duration -->
+            <TextView
+                android:id="@+id/rate_and_duration"
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:text="PKR 100 / 4 Hours"
+                android:fontFamily="@font/poppins"
+                android:layout_marginTop="5dp"
+
+                android:textSize="9sp" />
+
+            <!-- Active Now View -->
+
+            <TextView
+                android:id="@+id/activeNowTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"                android:layout_marginTop="5dp"
+
+                android:background="@drawable/rounded_button_white_with_red_border"
+                android:paddingStart="15dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="15dp"
+                android:paddingBottom="4dp"
+                android:text="Canceled"
+                android:textColor="@android:color/holo_red_dark"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+
+</LinearLayout>
